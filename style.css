@@ -1,0 +1,486 @@
+*{
+    font-size: 16px;
+    font-family: sans-serif;
+}
+
+header{
+    background-color: #ddd;
+    width: 100%;
+    height: auto;
+}
+
+.topo{
+    width: 80%;
+    height: auto;
+    margin:auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo{
+    width:fit-content;
+    height: auto;   
+}
+
+.logo img{
+    height: 100px;
+}
+
+nav{
+    width: fit-content;
+    height: auto;
+}
+
+nav ul{
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+nav ul li{
+    display: inline;
+    border-left: solid 2px #333;
+    padding-left: 12px;
+    padding-right: 12px;
+}
+
+nav ul li:first-child{
+    border-left: none;
+}
+
+nav ul li a{
+    text-decoration: none;
+    color:#333;
+    font-size: 1.4rem;
+    text-transform: uppercase;
+}
+
+nav ul li a:hover{
+    opacity: 0.7;
+}
+
+.banner{
+   width: 100%;
+   height: 600px;
+}
+
+.banner img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.servicos{
+    width: 95%;
+    height: auto;
+    display: flex;
+    justify-content: space-around;
+    margin: 40px auto;
+    padding: 0px;
+}
+
+.item-servicos{
+    width: 22%;
+    height: auto;
+}
+
+.item-servicos img{
+    width: 100%;
+    height: 270px;
+    object-fit: cover;
+}
+
+.item-servicos h2{
+    background-color: #000000;
+    color: #ffffff;
+    margin: 0;
+    text-align: center;
+    margin-top: -5px;
+    padding: 5px 0;
+    font-size: 1.4rem;
+}
+
+.publicidade{
+    width: 100%;
+    background-color: #ddd;
+    padding: 20px 0;
+}
+
+.publicidade h1{
+    text-align: center;
+    font-size: 40px;
+    text-transform: uppercase;
+}
+
+/* ###################Cliente############################# */
+
+.cliente{
+    width: 95%;
+    height: auto;
+    display: flex;
+    justify-content: center;
+    margin: 40px auto;
+    padding: 0px;
+}
+
+.conteudo-cliente{
+    width: 70%;
+    height: auto;
+}
+
+.conteudo-cliente h1{
+    font-size: 1.4rem;
+}
+
+.conteudo-cliente p{
+    font-size: 1.2rem;
+    line-height: 1.8rem;
+}
+
+.foto-cachorro{
+    width: 30%;
+    height: auto;
+}
+
+.foto-cachorro img{
+    width: 100%;
+}
+
+/* ########################## ATENDIMENTO ################ */
+
+.atendimento{
+    width: 95%;
+    height: auto;
+    display: flex;
+    justify-content: center;
+    margin: 40px auto;
+    padding: 0px;
+}
+
+.foto-atendimento, .atendimento-conteudo{
+    width: 50%;
+    height: auto;
+}
+
+.foto-atendimento img{
+    width: 100%;
+}
+
+.atendimento-conteudo{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(191, 212, 3);
+}
+
+.atendimento h1{
+    font-size: 3rem;
+}
+
+.atendimento h2{
+    font-size: 2.5rem;
+}
+
+/* ########################## FALE CONOSCO ################ */
+.fale-conosco{
+    background-color: #333;
+    color: #fff;
+    width: 100%;
+    height: auto;
+    padding: 40px 0;
+    display: flex;
+}
+
+.formulario, .contado{
+    flex: 1;              /* ocupa espaço proporcional */
+    min-width: 280px;     /* garante que não fique muito apertado */
+    max-width: 500px;     /* não deixa o formulário gigante */
+}
+
+.formulario input, .formulario textarea{
+    width: 90%;
+    padding: 10px;
+    margin-bottom: 5px;
+    border: none;
+    font-size: 1.2rem;
+}
+
+.formulario input[type="submit"]{
+    background-color: #000;
+    color: #fff;
+    cursor: pointer;
+    font-size: 1.2rem;
+    text-transform: uppercase;
+}
+
+.formulario input[type=submit]:hover{
+    background-color: #fff;
+    color: #000;
+
+}
+
+.contato .linha{
+    margin: 15px 0;
+    font-size: 1.2rem;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.linha i{
+    font-size: 1.5rem;
+}
+
+
+.icone i{
+    font-size: 3rem;
+}
+.mapa{
+    width: 100%;
+    height: 300px;
+    margin-top: 20px;
+    border: none;
+    border-radius: 10px;
+}
+
+.rodape{
+    background-color: #000;
+    color: #fff;
+    width: 100%;
+    height: auto;
+    padding: 10px 0;
+}
+.rodape p{
+    text-align: center;
+    margin: 0; 
+}
+
+/* ########################## PAGINA 2 ########################## */
+
+.titulo{
+    width: 100%;
+    height: auto;
+}
+
+.titulo h1{
+ width: 30%;
+ background-color: #000;
+ padding: 20px 0 20px 50px;
+ color: #fff;
+ font-size: 2.5rem;
+ text-transform: uppercase;
+ border-radius: 0 20px 20px 0;
+ margin: 50px 0 ;
+}
+
+/* deixa o paragrafo do lado da imagem, na pagina2.html */
+.banho{
+    width: 95%;
+    height: auto;
+    display: flex;
+    justify-content: center;
+    margin: 40px auto;
+    padding: 0px;
+}
+.img-banho{
+    width: 50%;
+    height: auto;
+}
+.texto-banho{
+    width: 50%;
+    height: auto;
+    padding: 0 20px;
+    display: flex;
+    flex-direction: column;
+}
+.texto-banho button{
+    width: fit-content;
+    background-color: #000;
+    color: #fff;
+    padding: 10px 20px;
+    text-decoration: none;
+    text-transform: uppercase;
+    margin-top: 20px;
+    border-radius: 5px;
+}
+.publicidade2{
+    width: 100%;
+    background-color: #ddd;
+    padding: 20px 0;
+}
+.publicidade2 h1{
+    text-align: center;
+    font-size: 40px;
+    text-transform: uppercase;
+}
+.cliente2{
+    width: 95%;
+    height: auto;
+    display: flex;
+    justify-content: center;
+    margin: 40px auto;
+    padding: 0px;
+}
+.conteudo-cliente2{
+     width: 70%;
+    height: auto;
+}
+.conteudo-cliente2 h1{
+    font-size: 1.4rem;
+}
+.conteudo-cliente2 p {
+     font-size: 1.2rem;
+    line-height: 1.8rem;
+}
+.foto-cachorro2{
+    width: 30%;
+    height: auto;
+}
+.foto-cachorro2 img{
+    width: 100%;
+}
+.conteudo-cliente2 button{
+    width: fit-content;
+    background-color: #000;
+    color: #fff;
+    padding: 10px 20px;
+    text-decoration: none;
+    text-transform: uppercase;
+    margin-top: 20px;
+    border-radius: 5px;
+}
+.servicos2{
+    width: 95%;
+    height: auto;
+    display: flex;
+    justify-content: space-around;
+    margin: 40px auto;
+    padding: 0px;
+}
+
+.item-servicos2{
+    width: 22%;
+    height: auto;
+}
+
+.item-servicos2 img{
+    width: 100%;
+    height: 270px;
+    object-fit: cover;
+}
+
+.item-servicos2 h2{
+    background-color: #000000;
+    color: #ffffff;
+    margin: 0;
+    text-align: center;
+    margin-top: -5px;
+    padding: 5px 0;
+    font-size: 1.4rem;
+}
+
+/* ########################## pagina 3 ########################## */
+
+/* ########################## ADESTRAMENTO - PARTE INFERIOR ########################## */
+
+.adestramento-inferior {
+    width: 90%;
+    margin: 50px auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+    font-family: sans-serif;
+}
+
+/* Texto */
+.texto-adestramento {
+    width: 80%;
+    text-align: justify;
+    line-height: 1.7rem;
+    font-size: 1.1rem;
+    color: #333;
+}
+
+.texto-adestramento p {
+    margin-bottom: 15px;
+}
+
+/* Galeria */
+.galeria-adestramento {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.galeria-adestramento img {
+    width: 180px;
+    height: 130px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+/* FAQ */
+.faq {
+    width: 80%;
+    margin-top: 20px;
+}
+
+.faq h2 {
+    text-align: center;
+    font-size: 1.8rem;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+    font-weight: bold;
+    color: #222;
+}
+
+/* Itens do FAQ */
+.faq details {
+    border: 1px solid #ccc;
+    border-radius: 3px;
+    margin-bottom: 10px;
+    overflow: hidden;
+    background-color: #f9f9f9;
+}
+
+.faq summary {
+    background-color: #666;
+    color: #fff;
+    padding: 12px 15px;
+    font-size: 1rem;
+    cursor: pointer;
+    font-weight: 500;
+}
+
+.faq summary:hover {
+    background-color: #444;
+}
+
+.faq details[open] summary {
+    background-color: #333;
+}
+
+.faq details p {
+    padding: 15px;
+    margin: 0;
+    background-color: #fff;
+    font-size: 1rem;
+    line-height: 1.5rem;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    .galeria-adestramento img {
+        width: 45%;
+        height: auto;
+    }
+
+    .texto-adestramento,
+    .faq {
+        width: 95%;
+    }
+}
